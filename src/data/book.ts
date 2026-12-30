@@ -2,7 +2,7 @@ export const RECIPIENT = 'Alex Liao'
 export const AUTHOR = 'Sanjana Gowda'
 export const BIRTHDAY = 'December 30, 2026'
 export const CARD_COUNT = 18
-export const CARDS_READY = 17
+export const CARDS_READY = 18
 
 export type BookPage =
   | { id: 'cover'; kind: 'cover'; label: string; scan: string }
@@ -24,7 +24,7 @@ const letters: Array<
   { id: 'grandma', label: 'Grandma', scan: 'grandma' },
   { id: 'mom', label: 'Mom', scan: 'mom' },
   { id: 'dad', label: 'Dad', scan: 'dad' },
-  { id: 'felix-brother', label: 'Felix, brother', waiting: 'Felix' },
+  { id: 'felix-brother', label: 'Felix, brother', scan: 'felix-brother' },
   { id: 'felix', label: 'Felix', scan: 'felix' },
   { id: 'max', label: 'Max', scan: 'max' },
   { id: 'peinado', label: 'Ms. Peinado', scan: 'peinado' },
